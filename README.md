@@ -133,7 +133,7 @@ print(min)
 
 #### Output: 3
 
-### REPLACE NUMBER ONE TO ZERO AND THE NEX NUMBER IS NUMBER ONE
+### REPLACE NUMBER ONE TO  ZERO AND THE NEX NUMBER IS NUMBER ONE
 
 ```python
 
@@ -170,7 +170,7 @@ print(arr)
 
 #### Output: [0,1,0,0,0]
 
-### FIND TH MAXIMAUN NUMBER IN ARRAY
+### FIND THE MAXIMAUN NUMBER IN ARRAY
 
 ```python
 
